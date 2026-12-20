@@ -62,4 +62,4 @@ ReactTouch is a revolutionary Magisk module specifically designed to improve the
   - ro.min.fling_velocity=10500: This configuration sets the minimum fling velocity, which is the speed at which a scroll or swipe gesture starts moving. By setting it to 10500, the minimum fling velocity is set to 10500 pixels per second. This ensures that small fling gestures are recognized and do not require excessive effort from the user to initiate scrolling or swiping.
 
 ### v1.0
-- Initial Release
+- Initial Release.
